@@ -16,7 +16,7 @@
         <h1>API NASA</h1>
     </header>
     <h2 class="mt-4 text-center text-light">Buscar imagen de NASA</h2>
-    <div class="container d-flex w-25 justify-content-center">
+    <div class="container d-flex w-100 w-md-25 justify-content-center">
         <div class="input-group w-50">
             <input type="date" class="form-control text-center w-25" placeholder="Selecciona una fecha"
                 id="fechaInput">
@@ -26,12 +26,12 @@
     </div>
 
     <div class="contenedor justify-content-center">
-        <div class="columna d-flex justify-content-center w-50">
+        <div class="columna d-flex justify-content-center align-items-center w-50">
 
-            <div class="card  w-100 bg-dark p-5">
+            <div class="card  w-100 bg-dark justify-content-center p-3">
                 <div class="d-none flex-column mx-auto align-items-center " id="apiCard">
-                    <img id="imagenApi" src="" class="card-img-top w-100 pt-3" alt="Imagen NASA">
-                    <div class="card-body w-100 p-0">
+                    <img id="imagenApi" src="" class="card-img-top w-100" alt="Imagen NASA">
+                    <div class="card-body w-100 d-flex flex-column justify-content-center p-0 mb-4">
                         <h5 class="card-title" id="tituloApi">Título aquí</h5>
                         <p class="card-text text-light" id="descripcionApi">
                             Selecciona una fecha y veras la...
@@ -56,9 +56,9 @@
 
         <div class="columna w-25">
             <p class="h3 mb-4 text-center text-light">Calendario</p>
-            <div id="calendario" class="m-1"></div>
-            <h2>Favoritos</h2>
-            <p>Contenido aquí…</p>
+            <div id="calendario" class="m-3"></div>
+            <p class="h1 text-center text-light mt-2">Favoritos</p>
+            <p class="h5 text-bg-info">Contenido aquí…</p>
         </div>
 
     </div>
